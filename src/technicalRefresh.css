@@ -1,0 +1,406 @@
+
+/* MonSuite technical workspace refresh; desktop-first tooling */
+.airflow-desktop-workspace { max-width:none!important; width:100%; padding:22px clamp(16px,2vw,42px) 60px; box-sizing:border-box; background:linear-gradient(145deg,#081322,#111f33); color:#e7f2ff; }
+.airflow-desktop-workspace .setup-header { max-width:none; display:flex; align-items:center; justify-content:space-between; gap:24px; border-bottom:1px solid #26394f; padding:8px 0 22px; margin-bottom:20px; }
+.airflow-desktop-workspace .setup-header h1 { font-size:clamp(1.75rem,3vw,2.65rem); margin:3px 0 8px; letter-spacing:-.035em; }
+.airflow-desktop-workspace .setup-header p { max-width:740px; color:#a6bdd5; }
+.airflow-desktop-workspace .setup-header-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.airflow-desktop-workspace .setup-header-actions select { width:auto; min-height:36px; background:#101f32; color:#e2efff; border:1px solid #395371; border-radius:8px; padding:7px 12px; }
+.airflow-desktop-workspace .setup-workspace { width:100%; max-width:none; display:grid!important; grid-template-columns:220px minmax(0,1fr) 260px!important; align-items:stretch; gap:12px; }
+.airflow-desktop-workspace .inventory-panel, .airflow-desktop-workspace .setup-workspace > aside { max-width:none; min-width:0; background:#102036; border:1px solid #294059; border-radius:12px; }
+.airflow-desktop-workspace .canvas-column { min-width:0; }
+.airflow-desktop-workspace .setup-canvas { min-height:calc(100vh - 290px); height:calc(100vh - 290px); max-height:none; border:1px solid #3d5874; border-radius:10px; background-color:#091727; box-shadow:inset 0 0 0 1px #1d354e,0 18px 50px #0004; }
+.airflow-desktop-workspace .canvas-toolbar { display:flex; align-items:center; flex-wrap:wrap; gap:12px; background:#10243a; border:1px solid #2e4964; border-radius:10px; margin-bottom:10px; padding:9px 14px; color:#bad0e4; }
+.airflow-desktop-workspace .canvas-toolbar strong { flex:1; font-weight:500; font-size:.8rem; }
+.airflow-desktop-workspace .system-spec-panel { max-width:none; margin-top:72px; scroll-margin-top:20px; background:#102036; color:#e5eef9; border:1px solid #304660; border-radius:16px; }
+.airflow-desktop-workspace .system-spec-header h2 { color:#e6f0fb; }
+.airflow-desktop-workspace .system-spec-header p { color:#a9c1d7; }
+.airflow-desktop-workspace .spec-card { background:#15283e; color:#dceafa; border:1px solid #304860; border-radius:12px; }
+.airflow-desktop-workspace .spec-card input, .airflow-desktop-workspace .spec-card select, .airflow-desktop-workspace .spec-card textarea { background:#0d1e31; color:#eef6ff; border:1px solid #3d5876; }
+.airflow-report-actions { margin:45px 0 20px; padding:26px; background:#102036; border:1px solid #345371; border-radius:16px; scroll-margin-top:16px; }
+.airflow-report-actions > p,.airflow-report-actions > div > p { color:#afc5dc; }
+.airflow-report-actions h2 { color:#eaf4ff; margin:4px 0; }
+.airflow-report-actions > button { margin:14px 0; }
+.airflow-report-result { border-top:1px solid #3b556e; padding-top:22px; margin-top:20px; }
+.airflow-report-result h3 { font-size:1.75rem; color:#e9faff; }
+.airflow-report-options { display:grid; grid-template-columns:repeat(auto-fit,minmax(185px,1fr)); gap:10px; margin:18px 0; }
+.airflow-report-options article { display:flex; flex-direction:column; gap:5px; padding:16px; border:1px solid #375671; border-radius:10px; background:#152d46; }
+.airflow-report-options article strong { color:#bfe7ff; font-size:1.05rem; }
+.airflow-report-options article small { color:#a9c0d5; }
+.airflow-report-caution { color:#f5d9ab!important; font-size:.87rem; }
+.technical-modal-backdrop { position:fixed; z-index:2000; inset:0; background:#020812d9; display:grid; place-items:center; padding:20px; }
+.technical-quick-modal { width:min(620px,100%); max-height:90vh; overflow:auto; background:#102034; color:#eef6ff; border:1px solid #466382; border-radius:18px; padding:26px; box-shadow:0 35px 100px #0009; }
+.technical-modal-top,.technical-modal-actions { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.technical-modal-top { font-size:.76rem; font-weight:800; letter-spacing:.11em; color:#83bee6; }
+.technical-step-progress { height:4px; border-radius:4px; background:#2b4054; margin:18px 0 30px; overflow:hidden; }
+.technical-step-progress i { display:block; height:100%; background:#55b4eb; transition:width .2s; }
+.technical-step-content { min-height:260px; display:grid; align-content:start; gap:18px; }
+.technical-step-content h2 { margin:0; font-size:1.45rem; }
+.technical-step-content label { display:flex; flex-direction:column; gap:7px; color:#c2d6e8; font-size:.87rem; font-weight:600; }
+.technical-step-content input,.technical-step-content select,.technical-step-content textarea { background:#0a1828; color:#fff; border:1px solid #425e79; border-radius:8px; padding:10px; width:100%; box-sizing:border-box; }
+.technical-step-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.technical-modal-actions { margin-top:24px; border-top:1px solid #29445b; padding-top:20px; }
+.technical-comparison-page { max-width:1550px!important; }
+.technical-compare-hero { padding:35px; background:linear-gradient(120deg,#101e30,#192f49); color:#eef6ff; border-radius:17px; border:1px solid #324962; }
+.technical-compare-hero h1 { font-size:clamp(2rem,4vw,3.5rem); letter-spacing:-.04em; margin:8px 0; color:#f4f8ff; }
+.technical-compare-hero > p { max-width:800px; color:#acc7df; }
+.technical-compare-stats { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+.technical-compare-stats span { display:flex; flex-direction:column; gap:3px; background:#203a56; border:1px solid #42617f; border-radius:10px; padding:12px 18px; color:#d3e3f3; }
+.technical-compare-stats strong { color:#94d7fc; }
+.technical-matrix-section { margin:44px 0; }
+.technical-matrix-scroll { overflow:auto; border:1px solid #ccd9e4; border-radius:12px; }
+.technical-matrix { border-collapse:collapse; min-width:1100px; width:100%; font-size:.85rem; }
+.technical-matrix th,.technical-matrix td { padding:14px; border-bottom:1px solid #dbe3ec; text-align:center; }
+.technical-matrix thead th { background:#172e48; color:#e9f3ff; position:sticky; top:0; z-index:2; }
+.technical-matrix tbody th { width:240px; min-width:240px; text-align:left; background:#f4f8fb; color:#183149; position:sticky; left:0; z-index:1; }
+.technical-matrix tbody th small { display:block; color:#617a92; font-weight:400; margin-top:4px; }
+.technical-matrix tbody tr:nth-child(even) td { background:#f4f7fa; }
+.tech-status { border-radius:20px; display:inline-block; padding:5px 9px; white-space:nowrap; font-size:.75rem; font-weight:700; }
+.tech-status.available { background:#d8f3e9; color:#136e4e; }
+.tech-status.review { background:#fff0c9; color:#865d0c; }
+.tech-status.unknown { background:#e7ecf1; color:#607083; }
+.technical-evidence-note { font-size:.82rem; color:#697c91; margin-top:14px; }
+.technical-competitor-grid,.technical-gap-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:15px; }
+.technical-competitor-card,.technical-gap-panel { padding:24px; background:#f4f8fc; border:1px solid #cfdee9; border-radius:13px; }
+.technical-competitor-card h3 { margin:4px 0 10px; color:#193550; }
+.technical-competitor-card ul { padding-left:20px; }
+.technical-competitor-card li { margin:6px 0; }
+.technical-response { border-top:1px solid #cedce8; margin-top:20px; padding-top:16px; }
+.technical-gap-panel { margin:35px 0 50px; }
+.technical-gap-grid article { background:#fff; border:1px solid #d4e0eb; border-radius:10px; padding:16px; }
+.technical-firmware-page { max-width:1500px!important; }
+.technical-firmware-hero { background:linear-gradient(115deg,#0d192c,#1a3654); border:1px solid #355271; border-radius:16px; padding:28px 34px; margin-bottom:22px; }
+.technical-firmware-hero h1 { color:#f1f7ff; font-size:clamp(2rem,4vw,3rem); letter-spacing:-.04em; }
+.technical-firmware-hero p { color:#a9c6df; }
+.technical-firmware-page .firmware-section-block { border:1px solid #d4e0eb; border-radius:14px; padding:22px; background:#f8fafc; margin-bottom:24px; }
+.technical-firmware-page .firmware-release-card { border:1px solid #c9d9e6; border-radius:12px; background:#fff; box-shadow:0 6px 24px #11253a0a; }
+.technical-firmware-page .firmware-version-pill { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; background:#16304a; color:#d0f0ff; border-radius:6px; }
+.technical-firmware-page .release-topline,.technical-firmware-page .firmware-meta,.technical-firmware-page .firmware-file-row { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.82rem; }
+.technical-firmware-page .firmware-file-row { background:#f2f7fb; border:1px solid #dfebf3; border-radius:6px; padding:9px; margin:5px 0; }
+@media(max-width:1050px) { .airflow-desktop-workspace .setup-workspace { grid-template-columns:190px minmax(0,1fr)!important; } .airflow-desktop-workspace .setup-workspace>aside:last-child { grid-column:1/-1; } }
+@media(max-width:700px) { .airflow-desktop-workspace .setup-workspace { grid-template-columns:1fr!important; } .airflow-desktop-workspace .setup-canvas { min-height:520px; height:520px; } .technical-step-grid { grid-template-columns:1fr; } .technical-compare-hero { padding:22px; } }
+
+.firmware-console-summary { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:22px; }
+.firmware-console-summary span { display:flex; flex-direction:column; gap:8px; padding:14px 18px; background:#213c59; border:1px solid #436481; border-radius:9px; }
+.firmware-console-summary small { font-size:.68rem; color:#b6cee3; letter-spacing:.08em; font-weight:800; }
+.firmware-console-summary strong { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:1.6rem; color:#ddf5ff; }
+.firmware-file-checksum { display:block; font-size:.68rem; opacity:.7; max-width:240px; overflow-wrap:anywhere; }
+@media(max-width:720px) { .firmware-console-summary {grid-template-columns:repeat(2,minmax(0,1fr));} }
+
+.technical-strength-gap { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; margin:32px 0; }
+.technical-position-card { padding:24px; background:#eaf6f4; border:1px solid #aed4cc; border-radius:12px; }
+.technical-position-card.warning { background:#fffaed; border-color:#e9d5a0; }
+.technical-position-card h3 { color:#183b50; margin:8px 0; }
+.technical-position-card small { color:#5c7185; }
+@media(max-width:750px) { .technical-strength-gap { grid-template-columns:1fr; } }
+
+
+/* v46 readability repair: explicit foreground/background pairs across the planner.
+   Original setup styles use a near-white header, while the technical theme uses
+   light text. Replacing both together avoids white-on-white in either theme. */
+html .airflow-desktop-workspace .setup-header,
+html[data-theme="light"] .airflow-desktop-workspace .setup-header,
+html[data-theme="dark"] .airflow-desktop-workspace .setup-header {
+  background: #102238;
+  border: 1px solid #35516d;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(1, 10, 23, .24);
+  padding: 24px 28px;
+  color: #f0f7ff;
+}
+html .airflow-desktop-workspace .setup-header h1,
+html[data-theme="light"] .airflow-desktop-workspace .setup-header h1,
+html[data-theme="dark"] .airflow-desktop-workspace .setup-header h1 {
+  color: #ffffff;
+  opacity: 1;
+  text-shadow: none;
+}
+html .airflow-desktop-workspace .setup-header .eyebrow {
+  color: #83cef5;
+}
+html .airflow-desktop-workspace .setup-header p:not(.eyebrow) {
+  color: #c4d5e7;
+  opacity: 1;
+}
+html .airflow-desktop-workspace .setup-panel,
+html .airflow-desktop-workspace .canvas-toolbar,
+html .airflow-desktop-workspace .system-spec-panel,
+html .airflow-desktop-workspace .spec-card,
+html .airflow-desktop-workspace .airflow-report-actions {
+  color: #eaf4ff;
+}
+html .airflow-desktop-workspace .setup-panel h1,
+html .airflow-desktop-workspace .setup-panel h2,
+html .airflow-desktop-workspace .setup-panel h3,
+html .airflow-desktop-workspace .setup-panel strong,
+html .airflow-desktop-workspace .setup-panel .panel-heading span,
+html .airflow-desktop-workspace .canvas-toolbar strong,
+html .airflow-desktop-workspace .system-spec-panel h2,
+html .airflow-desktop-workspace .system-spec-panel h3,
+html .airflow-desktop-workspace .spec-card strong,
+html .airflow-desktop-workspace .spec-card .panel-heading span,
+html .airflow-desktop-workspace .airflow-report-actions h2,
+html .airflow-desktop-workspace .airflow-report-actions h3 {
+  color: #f3f8ff;
+}
+html .airflow-desktop-workspace .setup-panel p,
+html .airflow-desktop-workspace .setup-panel li,
+html .airflow-desktop-workspace .setup-panel small,
+html .airflow-desktop-workspace .setup-panel label,
+html .airflow-desktop-workspace .system-spec-panel p,
+html .airflow-desktop-workspace .system-spec-panel small,
+html .airflow-desktop-workspace .system-spec-panel label,
+html .airflow-desktop-workspace .spec-card label,
+html .airflow-desktop-workspace .spec-card .panel-help,
+html .airflow-desktop-workspace .airflow-report-actions p {
+  color: #c5d7e9;
+}
+html .airflow-desktop-workspace .setup-panel .panel-heading strong,
+html .airflow-desktop-workspace .spec-card .panel-heading strong {
+  background: #263e55;
+  color: #dceefd;
+  border: 1px solid #41617b;
+}
+html .airflow-desktop-workspace .tool-button {
+  color: #d9eafd;
+  background: #1c354e;
+  border-color: #375a77;
+}
+html .airflow-desktop-workspace .tool-button:hover,
+html .airflow-desktop-workspace .tool-button.active {
+  color: #ffffff;
+  background: #225a81;
+  border-color: #62aada;
+}
+html .airflow-desktop-workspace .setup-panel input,
+html .airflow-desktop-workspace .setup-panel select,
+html .airflow-desktop-workspace .setup-panel textarea,
+html .airflow-desktop-workspace .spec-card input,
+html .airflow-desktop-workspace .spec-card select,
+html .airflow-desktop-workspace .spec-card textarea {
+  color: #f4f9ff;
+  background: #0e2033;
+  border: 1px solid #486782;
+}
+html .airflow-desktop-workspace input::placeholder,
+html .airflow-desktop-workspace textarea::placeholder {
+  color: #a4b8cb;
+  opacity: 1;
+}
+html .airflow-desktop-workspace .canvas-toolbar span,
+html .airflow-desktop-workspace .canvas-toolbar small {
+  color: #c2d7eb;
+}
+html .airflow-desktop-workspace .setup-header-actions .button.secondary {
+  color: #e8f5ff;
+  background: #223b55;
+  border: 1px solid #52718b;
+}
+html .airflow-desktop-workspace .setup-header-actions .button.secondary:hover {
+  color: white;
+  background: #315573;
+}
+html .airflow-desktop-workspace .setup-header-actions .button.primary {
+  color: #061827;
+  background: #8cdaff;
+  border-color: #8cdaff;
+}
+html .airflow-desktop-workspace .setup-header-actions .button.primary:hover {
+  background: #b8ebff;
+  border-color: #b8ebff;
+}
+html .airflow-desktop-workspace a:focus-visible,
+html .airflow-desktop-workspace button:focus-visible,
+html .airflow-desktop-workspace input:focus-visible,
+html .airflow-desktop-workspace select:focus-visible {
+  outline: 3px solid #8cdaff;
+  outline-offset: 2px;
+}
+
+/* v47 global theme refinements: class-specific backgrounds and readable text. */
+.scrubber-catalog-intro { display:flex;align-items:center;justify-content:space-between;gap:24px;margin:22px 0 14px;padding:22px 26px;background:#f4f8fc;border:1px solid #d5e3ee;border-radius:14px; }
+.scrubber-catalog-intro h2 {margin:5px 0 8px;color:#173951;}
+.scrubber-catalog-intro p:not(.eyebrow) {color:#506a7e;margin:0;}
+.scrubber-catalog-intro > span {padding:8px 13px;background:#e4eff7;color:#1e506e;border-radius:20px;white-space:nowrap;font-weight:700;}
+.scrubber-catalog-card {text-align:left;transition:border-color .18s,transform .18s,box-shadow .18s;}
+.scrubber-catalog-card:hover {transform:translateY(-2px);box-shadow:0 12px 26px rgba(20,50,80,.12);}
+.scrubber-catalog-card.active {border-color:#2b89c8;box-shadow:inset 0 0 0 1px #2b89c8;}
+.scrubber-image-placeholder {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:125px;width:100%;height:100%;background:repeating-linear-gradient(45deg,#edf3f7,#edf3f7 12px,#e6eef5 12px,#e6eef5 24px);color:#53748a;border-radius:10px;}
+.scrubber-image-placeholder .placeholder-icon {font-size:2rem;opacity:.8;}
+.scrubber-image-placeholder small {font-size:.6rem;letter-spacing:.11em;font-weight:800;}
+.abatebot-prototype-label {display:inline-block;font-size:clamp(.76rem,1.3vw,.95rem);font-weight:500;vertical-align:middle;color:#53768c;letter-spacing:0;line-height:1.5;}
+html[data-theme="dark"] .abatebot-prototype-label {color:#a8c3dc;}
+/* Explicit theme surfaces override legacy fixed light colors. */
+html[data-theme="dark"] .scrubber-catalog-intro,
+html[data-theme="dark"] .technical-matrix-section,
+html[data-theme="dark"] .technical-competitor-card,
+html[data-theme="dark"] .technical-gap-panel,
+html[data-theme="dark"] .technical-position-card,
+html[data-theme="dark"] .technical-position-card.warning,
+html[data-theme="dark"] .technical-gap-grid article,
+html[data-theme="dark"] .technical-matrix tbody th,
+html[data-theme="dark"] .technical-matrix tbody tr:nth-child(even) td,
+html[data-theme="dark"] .technical-matrix tbody td,
+html[data-theme="dark"] .project-stat-card,
+html[data-theme="dark"] .project-form-card,
+html[data-theme="dark"] .project-card,
+html[data-theme="dark"] .project-detail-card,
+html[data-theme="dark"] .project-form-grid,
+html[data-theme="dark"] .project-analysis-card,
+html[data-theme="dark"] .project-info-card,
+html[data-theme="dark"] .project-data-card,
+html[data-theme="dark"] .project-report-card,
+html[data-theme="dark"] .settings-card,
+html[data-theme="dark"] .wide-settings-card,
+html[data-theme="dark"] .admin-editor-panel,
+html[data-theme="dark"] .admin-form,
+html[data-theme="dark"] .admin-manage-row,
+html[data-theme="dark"] .revision-file-card,
+html[data-theme="dark"] .revision-file-block,
+html[data-theme="dark"] .firmware-section-block,
+html[data-theme="dark"] .firmware-release-card,
+html[data-theme="dark"] .firmware-warning-banner,
+html[data-theme="dark"] .firmware-file-row,
+html[data-theme="dark"] .release-notes-grid,
+html[data-theme="dark"] .news-list,
+html[data-theme="dark"] .news-date-badge,
+html[data-theme="dark"] .downloads-hero,
+html[data-theme="dark"] .downloads-stats,
+html[data-theme="dark"] .download-card-grid,
+html[data-theme="dark"] .download-card,
+html[data-theme="dark"] .download-stat,
+html[data-theme="dark"] .product-doc-card,
+html[data-theme="dark"] .product-spec-list div,
+html[data-theme="dark"] .product-detail-section,
+html[data-theme="dark"] .product-gallery,
+html[data-theme="dark"] .product-image-wrap,
+html[data-theme="dark"] .system-spec-panel,
+html[data-theme="dark"] .spec-card,
+html[data-theme="dark"] .airflow-report-actions,
+html[data-theme="dark"] .pressure-principle-card,
+html[data-theme="dark"] .calculator-card,
+html[data-theme="dark"] .reference-grid > *,
+html[data-theme="dark"] .resources-card,
+html[data-theme="dark"] .resource-link-card,
+html[data-theme="dark"] .glossary-card,
+html[data-theme="dark"] .check-card,
+html[data-theme="dark"] .status-callout,
+html[data-theme="dark"] .connect-pressure-card {
+  background:#101e30;
+  color:#e9f2fd;
+  border-color:#38506a;
+  box-shadow:none;
+}
+html[data-theme="dark"] .technical-matrix tbody tr:nth-child(even) td {background:#17283b;}
+html[data-theme="dark"] .technical-matrix th,
+html[data-theme="dark"] .technical-matrix td {border-color:#38506a;}
+html[data-theme="dark"] .technical-matrix tbody th {background:#17283b;}
+html[data-theme="dark"] .scrubber-catalog-intro h2,
+html[data-theme="dark"] .technical-competitor-card h3,
+html[data-theme="dark"] .technical-position-card h3,
+html[data-theme="dark"] .technical-gap-panel h2,
+html[data-theme="dark"] .technical-matrix tbody th,
+html[data-theme="dark"] .project-stat-card strong,
+html[data-theme="dark"] .project-form-card h2,
+html[data-theme="dark"] .settings-card h2,
+html[data-theme="dark"] .firmware-section-block h2,
+html[data-theme="dark"] .firmware-release-card h2,
+html[data-theme="dark"] .product-detail-section h3,
+html[data-theme="dark"] .spec-card h3,
+html[data-theme="dark"] .system-spec-panel h2 {
+  color:#f0f8ff;
+}
+html[data-theme="dark"] .scrubber-catalog-intro p,
+html[data-theme="dark"] .technical-competitor-card p,
+html[data-theme="dark"] .technical-position-card p,
+html[data-theme="dark"] .technical-position-card small,
+html[data-theme="dark"] .technical-gap-panel p,
+html[data-theme="dark"] .technical-matrix tbody th small,
+html[data-theme="dark"] .technical-evidence-note,
+html[data-theme="dark"] .settings-card p,
+html[data-theme="dark"] .firmware-section-block p,
+html[data-theme="dark"] .product-detail-panel p,
+html[data-theme="dark"] .download-card p,
+html[data-theme="dark"] .news-card p,
+html[data-theme="dark"] .system-spec-panel p {
+  color:#bed0e4;
+}
+html[data-theme="dark"] .scrubber-catalog-intro > span {background:#29435c;color:#d6ecff;}
+html[data-theme="dark"] .scrubber-image-placeholder {background:repeating-linear-gradient(45deg,#14273a,#14273a 12px,#1a3147 12px,#1a3147 24px);color:#a2c9e3;}
+html[data-theme="dark"] .technical-matrix .tech-status.available {background:#153f35;color:#b8f3d8;}
+html[data-theme="dark"] .technical-matrix .tech-status.review {background:#45351b;color:#ffe1a1;}
+html[data-theme="dark"] .technical-matrix .tech-status.unknown {background:#29384a;color:#d0dfed;}
+html[data-theme="dark"] .technical-firmware-page .firmware-section-block {background:#0e1d2f;border-color:#344e68;}
+html[data-theme="dark"] .technical-firmware-page .firmware-release-card {background:#14263b;border-color:#3a526b;}
+html[data-theme="dark"] .technical-firmware-page .firmware-file-row {background:#0d1f31;border-color:#38516b;}
+html[data-theme="dark"] .product-card,
+html[data-theme="dark"] .product-detail-panel,
+html[data-theme="dark"] .product-controls,
+html[data-theme="dark"] .news-card,
+html[data-theme="dark"] .downloads-control-panel,
+html[data-theme="dark"] .download-card,
+html[data-theme="dark"] .settings-hero {
+ background:#112238;color:#eaf4ff;border-color:#38516b;
+}
+html[data-theme="dark"] .product-tabs button.active {color:#fff;background:#1e76ba;}
+html[data-theme="dark"] .technical-compare-hero {border-color:#415e7a;}
+@media(max-width:780px) {.scrubber-catalog-intro{flex-direction:column;align-items:flex-start;}}
+
+.scrubber-open-specs {display:inline-flex;margin-top:12px;padding:7px 10px;border-radius:7px;background:#e3f1fb;color:#165680;font-size:.75rem;font-weight:800;letter-spacing:.01em;}
+#product-technical-details {scroll-margin-top:100px;}
+#product-catalog-grid {scroll-margin-top:110px;}
+html[data-theme="dark"] .scrubber-open-specs {background:#21496a;color:#bde8ff;}
+html[data-theme="dark"] .product-spec-list dt,
+html[data-theme="dark"] .product-detail-panel li,
+html[data-theme="dark"] .product-detail-panel label,
+html[data-theme="dark"] .product-card h3 {color:#d9e9f9;}
+html[data-theme="dark"] .product-spec-list dd {color:#e9f6ff;}
+
+/* Product polish: keep the empty inspector legible regardless of old light panel backgrounds. */
+html .airflow-desktop-workspace .setup-workspace > .details-panel .empty-details {
+  background: #172c43 !important;
+  color: #eaf4ff !important;
+  border: 1px solid #41607b;
+  border-radius: 12px;
+  padding: 22px 18px;
+}
+html .airflow-desktop-workspace .setup-workspace > .details-panel .empty-details h2 {
+  color: #ffffff !important;
+  opacity: 1;
+}
+html .airflow-desktop-workspace .setup-workspace > .details-panel .empty-details p {
+  color: #c5d9eb !important;
+  opacity: 1;
+}
+
+
+/* Airflow Planner inspector: use the same deep blue surface for the rules,
+   empty selection, power check, and related inspector cards in both themes.
+   These overrides supersede the legacy white card gradient in styles.css. */
+html .airflow-desktop-workspace .setup-workspace > .details-panel .rules-card,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .empty-details,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .power-card,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .selected-card,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .parts-list-card {
+  background: #172c43 !important;
+  background-image: none !important;
+  color: #eaf4ff !important;
+  border: 1px solid #41607b !important;
+  border-radius: 12px;
+}
+html .airflow-desktop-workspace .setup-workspace > .details-panel .rules-card strong,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .rules-card h2,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .empty-details h2,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .power-card h2,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .selected-card h2,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .parts-list-card h2 {
+  color: #f4f9ff !important;
+}
+html .airflow-desktop-workspace .setup-workspace > .details-panel .rules-card li,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .rules-card ul,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .empty-details p,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .power-card p,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .selected-card p,
+html .airflow-desktop-workspace .setup-workspace > .details-panel .parts-list-card p {
+  color: #c5d9eb !important;
+}
